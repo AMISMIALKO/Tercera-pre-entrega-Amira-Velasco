@@ -1,0 +1,17 @@
+/* MIXINS */
+@mixin tel {
+  @media (max-width: $tel) {
+    @content;
+  }
+}
+
+@mixin boton-primario($bg, $bg-hover) {
+  background: $bg;
+  border-color: $bg;
+  color: #bba868;
+
+  &:hover {
+    background: $bg-hover;
+    border-color: $bg-hover;
+  }
+}

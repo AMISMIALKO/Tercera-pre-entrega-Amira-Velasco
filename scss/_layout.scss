@@ -1,0 +1,109 @@
+/* MENÚ */
+.menu-simple {
+  .nav-link {
+    border: 1px solid #cfd6dd;
+    border-radius: 999px;
+    padding: 6px 12px;
+    color: #4b5a69;
+
+    &:hover {
+      background: #f6f8fa;
+    }
+  }
+}
+
+/* PORTADA (como el ejemplo que enviaste) */
+.portada {
+  background-image: url('../assets/img/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: $alto-portada;
+  position: relative;
+}
+
+.portada-capa {
+  background: rgba(0,0,0,.28); /* overlay */
+  min-height: $alto-portada;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 0;
+  animation: aparecer .5s ease both;
+
+  .titulo-portada {
+    color: #fff;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+
+  .subtitulo-portada {
+    color: #fff;
+    opacity: .95;
+    margin-bottom: 16px;
+  }
+
+  .boton-portada {
+    @include boton-primario($color-boton, $color-boton-hover);
+  }
+}
+
+/* REDES */
+.redes {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* TARJETAS DE SERVICIOS */
+.tarjeta-servicio {
+  @extend %tarjeta-base;
+  padding: 12px;
+  margin: 8px 0;
+  transition: transform .2s ease, box-shadow .2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  }
+}
+
+/* GRILLA DE PROYECTOS */
+.grilla-proyectos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+
+  @include tel {
+    grid-template-columns: 1fr; /* mobile */
+  }
+}
+
+.proyecto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.imagen-sombra {
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.06);
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+  background: #fff;
+  border-top: 1px solid #e9eef3;
+  text-align: center;
+  padding: 16px 0;
+}
+
+/* Utilidades */
+.fondo-claro { background: $color-fondo-claro; }
+.borde-inferior { border-bottom: 1px solid #e9eef3; }
+.fondo-blanco { background: #fff; }
+.titulo-sitio { font-weight: 600; }
+.subtitulo { font-size: 1.25rem; margin-bottom: .75rem; }
+.lista-contacto { list-style: none; padding: 0; }
+.lista-contacto li { margin-bottom: .5rem; }

@@ -1,0 +1,12 @@
+{
+  "name": "preentrega3-es-portada",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "sass": "sass --watch scss/main.scss css/style.css --source-map",
+    "sass:build": "sass scss/main.scss css/style.css --style=compressed --source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}
